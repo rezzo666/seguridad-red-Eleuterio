@@ -1,0 +1,1 @@
+realizar un buen hardening como mejorar las contraseñas, incluir MFA, mejorar la seguridad en la red, mejorar el acceso por VPN e incluir roles y permisos
